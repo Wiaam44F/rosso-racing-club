@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact - Rosso Racing Club</title>
+        <link rel="stylesheet" href="styleclub.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/rosso-racing-club-logo.png" alt="Rosso Racing Club Logo">
+            </a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="burger">☰</label>
+            <nav class="menu">
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html">À propos</a>
+                <a href="boutique.html">Boutique</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section class="contact">
+                <h1>Contact</h1>
+                <div class="contact-grille">
+                    <div class="contact-infos">
+                        <h2>Nous trouver</h2>
+                        <p>12 rue du Circuit, Maranelle</p>
+                        <p>01 23 45 67 89</p>
+                        <p>contact@rossoracing.com</p>
+
+                        <h2>Horaires</h2>
+                        <p>Mercredi : 14h - 18h</p>
+                        <p>Samedi et dimanche : 10h - 18h</p>
+                    </div>
+
+                    <form class="formulaire" action="mailto:contact@rossoracing.fr" method="post">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+
+                        <label for="activite">Activité qui vous intéresse</label>
+                        <select id="activite" name="activite">
+                            <option>Karting loisir</option>
+                            <option>Compétition</option>
+                            <option>Stages jeunes</option>
+                            <option>Simracing</option>
+                        </select>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+
+                        <button type="submit" class="btn">Envoyer</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="footer-column">
+                <div class="footer-bloc">
+                    <h4>Rosso Racing Club</h4>
+                    <p>La passion, à pleine vitesse</p>
+                </div>
+                <div class="footer-bloc">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-bloc">
+                    <h4>Contact</h4>
+                    <p>12 rue du Circuit, Maranelle</p>
+                    <p>01 23 45 67 89</p>
+                    <p>contact@rossoracing.com</p>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Rosso Racing Club. Tous droits réservés.</p>
+        </footer>
+    </body>
+</html>
