@@ -46,15 +46,23 @@
                         <input type="date" id="date" name="date" required>
 
                         <label for="activite">Activité qui vous intéresse</label>
-                        <select id="activite" name="activite">
-                            <option>Karting loisir</option>
-                            <option>Compétition</option>
-                            <option>Stages jeunes</option>
-                            <option>Simracing</option>
+                        <select id="activite" name="activite" required>
+                            <option value="">Aucune</option>
+                            <option value="karting">Karting loisir</option>
+                            <option value="competition">Compétition</option>
+                            <option value="stages">Stages jeunes</option>
+                            <option value="maillot">Maillot officiel</option>
+                        </select>
+                         <select id="commande" name="commande" required>
+                            <option value="">Aucune</option>
+                            <option value="veste">Veste d'écurie</option>
+                            <option value="gants">Gants de pilote</option>
+                            <option value="casquette">Casquette</option>
+                            <option value="simracing">Simracing</option>
                         </select>
 
                         <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <textarea id="message" name="message" rows="5" required placeholder="Qu'est ce qui vous passionne dans cette activité ?"></textarea>
 
                         <button type="submit" class="btn">Envoyer</button>
                     </form>
